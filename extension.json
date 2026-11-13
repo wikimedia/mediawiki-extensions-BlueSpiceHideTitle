@@ -63,6 +63,9 @@
 				"bs-hidetitle-ve-dialog-meta-settings-hidetitle",
 				"bs-hidetitle-ve-dialog-meta-settings-hidetitle-label",
 				"bs-hidetitle-ve-dialog-meta-settings-hidetitle-label-help"
+			],
+			"dependencies": [
+				"mediawiki.jqueryMsg"
 			]
 		}
 	},
