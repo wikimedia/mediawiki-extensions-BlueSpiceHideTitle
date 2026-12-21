@@ -1,9 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-hidetitle-desc": "صفحے دا عنوان لکاوݨ کیتے جادوئی لفظ <code><nowiki>__HIDETITLE__</nowiki></code> رلیندی ہے",
 	"bs-hidetitle-ve-dialog-meta-settings-showtitle": "ݙِکھاؤ",
-	"bs-hidetitle-ve-dialog-meta-settings-hidetitle": "لُکاؤ"
+	"bs-hidetitle-ve-dialog-meta-settings-hidetitle": "لُکاؤ",
+	"bs-hidetitle-ve-dialog-meta-settings-hidetitle-label": "عنوان دی نظر",
+	"bs-hidetitle-ve-dialog-meta-settings-hidetitle-label-help": "تساں ݙس سڳدے وے جو صفحے دا عنوان نظر آوے یا کائنی۔"
 }
